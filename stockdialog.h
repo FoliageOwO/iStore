@@ -20,8 +20,8 @@ public:
     
     QString getProductId() const;
     int getQuantity() const;
-    QString getHandler() const; // For stock in
-    QString getDepartment() const; // For stock out
+    QString getHandler() const; // in
+    QString getDepartment() const; // out
     QDate getDate() const;
 
 private slots:
@@ -38,12 +38,12 @@ private:
     
     QComboBox *productCombo;
     QSpinBox *quantitySpinBox;
-    QLineEdit *handlerEdit; // For stock in
-    QLineEdit *departmentEdit; // For stock out
+    QLineEdit *handlerEdit; // in
+    QLineEdit *departmentEdit; // out
     QDateEdit *dateEdit;
     
     QPushButton *okButton;
     QPushButton *cancelButton;
 };
 
-#endif // STOCKDIALOG_H
+#endif

@@ -4,7 +4,6 @@
 QVector<Product> TestData::generateProducts() {
     QVector<Product> products;
     
-    // 添加100个精心设计的产品数据
     products.append(Product("P001", "联想拯救者Y7000P", "15.6寸, i7-12700H, 16GB, 512GB SSD, RTX 3060", 8999.00, "联想集团", 15, 5));
     products.append(Product("P002", "罗技G502 HERO", "有线, 16000DPI, 11键", 399.00, "罗技", 45, 10));
     products.append(Product("P003", "雷蛇黑寡妇蜘蛛V3", "机械键盘, 绿轴, RGB", 899.00, "雷蛇", 25, 8));
@@ -55,8 +54,6 @@ QVector<Product> TestData::generateProducts() {
     products.append(Product("P048", "海盗船K70 RGB MK.2", "机械键盘, 青轴", 899.00, "海盗船", 11, 3));
     products.append(Product("P049", "LG 27GP850-B", "27寸, 1440P, 165Hz, Nano IPS", 2799.00, "LG", 7, 2));
     products.append(Product("P050", "华硕TUF GAMING VG27AQ", "27寸, 1440P, 165Hz, IPS", 2499.00, "华硕", 9, 3));
-    
-    // 添加更多产品以达到100个
     products.append(Product("P051", "闪迪Extreme Pro", "128GB, SDXC, V30, UHS-II", 599.00, "闪迪", 20, 5));
     products.append(Product("P052", "东芝Canvio Basics", "1TB, USB 3.0, 移动硬盘", 399.00, "东芝", 30, 10));
     products.append(Product("P053", "Beats Studio Buds", "真无线, 主动降噪", 1199.00, "苹果", 18, 5));
@@ -118,24 +115,20 @@ void TestData::initializeInventory(InventoryManager *manager) {
         manager->addProduct(product);
     }
     
-    // 添加一些库存操作记录
     QDate currentDate = QDate::currentDate();
     
-    // 为一些产品添加入库记录
     manager->stockIn("P001", 20, "采购部张三", currentDate.addDays(-30));
     manager->stockIn("P002", 50, "采购部李四", currentDate.addDays(-28));
     manager->stockIn("P003", 30, "采购部王五", currentDate.addDays(-25));
     manager->stockIn("P004", 12, "采购部赵六", currentDate.addDays(-22));
     manager->stockIn("P005", 40, "采购部钱七", currentDate.addDays(-20));
     
-    // 为一些产品添加出库记录
     manager->stockOut("P001", 5, "销售部小明", currentDate.addDays(-15));
     manager->stockOut("P002", 5, "市场部小红", currentDate.addDays(-14));
     manager->stockOut("P003", 5, "技术部小刚", currentDate.addDays(-12));
     manager->stockOut("P004", 4, "设计部小丽", currentDate.addDays(-10));
     manager->stockOut("P005", 5, "行政部小强", currentDate.addDays(-8));
     
-    // 添加更多操作记录
     manager->stockIn("P006", 25, "采购部张三", currentDate.addDays(-18));
     manager->stockOut("P006", 5, "销售部小明", currentDate.addDays(-5));
     

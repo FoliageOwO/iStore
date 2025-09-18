@@ -37,4 +37,4 @@ private:
     QPushButton *closeButton;
 };
 
-#endif // REPORTDIALOG_H
+#endif

@@ -21,4 +21,4 @@ private:
     static int getRandomMinStock();
 };
 
-#endif // TESTDATA_H
+#endif

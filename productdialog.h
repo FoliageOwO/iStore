@@ -44,4 +44,4 @@ private:
     bool isEditMode;
 };
 
-#endif // PRODUCTDIALOG_H
+#endif

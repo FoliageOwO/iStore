@@ -42,4 +42,4 @@ private:
     QDate lastUpdated;
 };
 
-#endif // PRODUCT_H
+#endif

@@ -23,11 +23,11 @@ public:
     
     struct Transaction {
         QString productId;
-        QString type; // "IN" or "OUT"
+        QString type; // "IN" || "OUT"
         int quantity;
         QDate date;
-        QString handler; // For stock in
-        QString department; // For stock out
+        QString handler; // in
+        QString department; // out
     };
     
     QVector<Transaction> getTransactions() const;

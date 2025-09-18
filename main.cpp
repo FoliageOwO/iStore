@@ -8,7 +8,6 @@ int main(int argc, char *argv[])
 {
     QApplication a(argc, argv);
     
-    // Load stylesheet
     QFile file(":/stylesheet.qss");
     if (!file.exists()) {
         file.setFileName("stylesheet.qss");
